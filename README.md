@@ -1,20 +1,13 @@
 # Meus Scripts de Shell
 
-Uma coleção de scripts de shell (`bash`) para automação de tarefas diversas, como organização de arquivos, diagnósticos de rede e utilitários Git.
+Scripts de shell (`bash`) avulsos.
 
-## Scripts Principais
-
-| Script | Descrição | Exemplo de Uso |
+| Script | Descrição | Exemplo de uso |
 | :--- | :--- | :--- |
-| `organizar_midia.sh` | Organiza uma pasta de mídia em subpastas por ano e categoria (Imagens, Videos, etc.), baseado na data de modificação dos arquivos. | `bash organizar_midia.sh /caminho/para/fotos` |
-| `pingnet.sh` | Executa um `ping` em todos os hosts de uma sub-rede para descobrir quais estão ativos. | `bash pingnet.sh 192.168.0` |
-| `organizar_por_ano.sh`| Uma versão mais simples que organiza arquivos em pastas por ano de modificação. | `bash organizar_por_ano.sh /caminho/para/arquivos` |
-| `organizar_por_ano_tipo.sh`| Organiza arquivos por ano e, em seguida, por tipo (extensão).| `bash organizar_por_ano_tipo.sh /caminho/para/arquivos` |
+| `pingnet.sh` | Faz `ping` em todos os hosts de uma sub-rede /24 para descobrir quais estão ativos. | `bash pingnet.sh 192.168.0` |
 
-## Git Hooks
-
-A pasta `git-hooks/` contém uma variedade de scripts que podem ser usados como Git Hooks para automatizar tarefas durante o ciclo de vida do Git (ex: `pre-commit`, `post-update`).
+Os antigos scripts de organização (`organizar_midia.sh`, `organizar_por_ano.sh`, `organizar_por_ano_tipo.sh`) foram substituídos pelo [organizar_arquivos](https://github.com/murilogiatti/organizar_arquivos), que organiza qualquer pasta em `ano/categoria/extensão`.
 
 ## Licença
 
-Este projeto é de domínio público. Sinta-se à vontade para usar e modificar os scripts como desejar.
+MIT — veja `LICENSE`.
