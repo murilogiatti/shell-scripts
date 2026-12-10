@@ -1,5 +1,7 @@
 # Meus Scripts de Shell
 
+> **Arquivado em 2026-12-10.** Os scripts de organização foram para o [organizar_arquivos](https://github.com/murilogiatti/organizar_arquivos); o `pingnet.sh` segue disponível aqui para consulta.
+
 Scripts de shell (`bash`) avulsos.
 
 | Script | Descrição | Exemplo de uso |
